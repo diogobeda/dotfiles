@@ -1,0 +1,14 @@
+[settings]
+idiomatic_version_file = true
+
+[env]
+NODE_OPTIONS = '--experimental-sqlite'
+
+[tools]
+ruby = "3.3.6"
+nodejs = "22.2.0"
+java = "openjdk-17"
+rust = "1.77.1"
+php = "8.3.7"
+zig = "0.15.1"
+zls = "0.15.1"
