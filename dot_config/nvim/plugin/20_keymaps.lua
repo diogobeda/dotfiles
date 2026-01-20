@@ -58,10 +58,10 @@ _G.Config.leader_group_clues = {
   { mode = 'n', keys = '<Leader>m', desc = '+Map' },
   { mode = 'n', keys = '<Leader>o', desc = '+Other' },
   { mode = 'n', keys = '<Leader>s', desc = '+Session' },
-  { mode = 'n', keys = '<Leader>t', desc = '+Terminal' },
+  { mode = 'n', keys = '<Leader>T', desc = '+Terminal' },
   { mode = 'n', keys = '<Leader>v', desc = '+Visits' },
   { mode = 'n', keys = '<Leader>y', desc = '+Yank' },
-  { mode = 'n', keys = '<Leader>T', desc = '+Test' },
+  { mode = 'n', keys = '<Leader>t', desc = '+Test' },
 
   { mode = 'x', keys = '<Leader>g', desc = '+Git' },
   { mode = 'x', keys = '<Leader>l', desc = '+Language' },
@@ -226,8 +226,8 @@ nmap_leader('sr', '<Cmd>lua MiniSessions.select("read")<CR>',   'Read')
 nmap_leader('sw', '<Cmd>lua MiniSessions.write()<CR>',          'Write current')
 
 -- t is for 'Terminal'
-nmap_leader('tT', '<Cmd>horizontal term<CR>', 'Terminal (horizontal)')
-nmap_leader('tt', '<Cmd>vertical term<CR>',   'Terminal (vertical)')
+nmap_leader('TT', '<Cmd>horizontal term<CR>', 'Terminal (horizontal)')
+nmap_leader('Tt', '<Cmd>vertical term<CR>',   'Terminal (vertical)')
 
 -- v is for 'Visits'. Common usage:
 -- - `<Leader>vv` - add    "core" label to current file.
@@ -254,8 +254,9 @@ nmap_leader('yR', '<Cmd>let @+ = expand("%")<CR>', 'Yank relative path')
 nmap_leader('yA', '<Cmd>let @+ = expand("%:p")<CR>', 'Yank absolute path')
 
 -- T for 'Test'
-nmap_leader('Tf', '<Cmd>:TestFile<CR>', 'Test file')
-nmap_leader('Ts', '<Cmd>:TestSuite<CR>', 'Test suite')
-nmap_leader('Tn', '<Cmd>:TestNearest<CR>', 'Test nearest')
+nmap_leader('tf', '<Cmd>:TestFile<CR>', 'Test file')
+nmap_leader('ts', '<Cmd>:TestSuite<CR>', 'Test suite')
+nmap_leader('tn', '<Cmd>:TestNearest<CR>', 'Test nearest')
+nmap_leader('tl', '<Cmd>:TestNearest<CR>', 'Test line (nearest)')
 
 -- stylua: ignore end
