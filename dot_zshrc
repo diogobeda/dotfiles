@@ -157,7 +157,7 @@ export PATH=~/.local/bin:$PATH
 export AWS_PROFILE=personal
 export AWS_REGION=us-east-1
 
-export EDITOR="code-insiders --wait"
+export EDITOR="nvim"
 export DISABLE_SPRING=true
 
 # heroku autocomplete setup
