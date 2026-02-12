@@ -1,9 +1,6 @@
 [settings]
 idiomatic_version_file = true
 
-[env]
-NODE_OPTIONS = '--experimental-sqlite'
-
 [tools]
 ruby = "3.3.6"
 nodejs = "22.2.0"
