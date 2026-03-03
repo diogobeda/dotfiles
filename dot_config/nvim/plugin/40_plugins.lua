@@ -116,6 +116,8 @@ now_if_args(function()
   add('tpope/vim-endwise')
   add('tpope/vim-bundler')
   add('vim-test/vim-test')
+
+  vim.api.nvim_create_user_command("AC", "execute e rails#buffer().alternate()")
 end)
 
 -- Web-dev plugins ============================================================
