@@ -116,8 +116,6 @@ now_if_args(function()
   add('tpope/vim-endwise')
   add('tpope/vim-bundler')
   add('vim-test/vim-test')
-
-  vim.api.nvim_create_user_command("AC", "execute e rails#buffer().alternate()")
 end)
 
 -- Web-dev plugins ============================================================
@@ -185,8 +183,3 @@ later(function() add('rafamadriz/friendly-snippets') end)
 --   -- Enable only one
 --   vim.cmd('color everforest')
 -- end)
-
-now_if_args(function()
-  add('github/copilot.vim')
-  vim.cmd('Copilot setup')
-end)
